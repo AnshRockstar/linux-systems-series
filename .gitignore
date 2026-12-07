@@ -1,0 +1,13 @@
+*.o
+*.i
+*.s
+*.a
+*.so
+main
+main_static
+main_dynamic
+regions
+dup_offset
+epoll_pipes
+links
+*.txt
